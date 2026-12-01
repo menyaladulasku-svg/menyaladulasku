@@ -1,0 +1,52 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#0a0a0a;color:#f2f2f2;font-family:'Space Grotesk',sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.nav{height:76px;padding:0 7vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #222}
+.brand{font-family:'DM Mono',monospace;font-weight:500;font-size:1.05rem;letter-spacing:.08em}
+.brand span{color:#e3262e}
+.nav-link{font-family:'DM Mono',monospace;font-size:.72rem;color:#aaa;transition:.2s}
+.nav-link:hover{color:#fff}
+.hero{min-height:calc(100vh - 76px);padding:13vh 7vw 10vh;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid #222}
+.eyebrow,.section-label{font-family:'DM Mono',monospace;font-size:.68rem;letter-spacing:.14em;color:#e3262e}
+.eyebrow{margin-bottom:2rem}
+h1{font-size:clamp(4rem,12vw,10rem);line-height:.83;letter-spacing:-.07em;font-weight:700;max-width:1000px}
+h1 span{color:#e3262e}
+.intro{max-width:620px;color:#aaa;font-size:1rem;margin-top:2.3rem}
+.actions{display:flex;gap:12px;margin-top:2rem;flex-wrap:wrap}
+.button{padding:13px 18px;border:1px solid #333;font-size:.85rem;font-weight:600}
+.button.primary{background:#e3262e;border-color:#e3262e;color:#fff}
+.button.secondary{color:#ddd}
+.button:hover{transform:translateY(-2px)}
+.section{padding:100px 7vw;border-bottom:1px solid #222}
+.section-label{margin-bottom:55px}
+.content{max-width:850px}
+h2{font-size:clamp(2.3rem,6vw,5rem);line-height:1;letter-spacing:-.04em;margin-bottom:30px}
+.content p{font-size:1.05rem;color:#bbb;max-width:760px;margin-bottom:18px}
+.content .muted{font-family:'DM Mono',monospace;font-size:.72rem;color:#777;margin-top:35px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{min-height:250px;border:1px solid #292929;padding:25px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s}
+.card:hover{border-color:#e3262e;transform:translateY(-4px)}
+.card span{font-family:'DM Mono',monospace;font-size:.7rem;color:#e3262e}
+.card h3{font-size:1.6rem;letter-spacing:-.03em}
+.card p{color:#888;font-size:.9rem}
+.statement{padding:120px 7vw;background:#e3262e;color:#fff}
+.statement p{font-size:clamp(2rem,6vw,5.5rem);line-height:.95;letter-spacing:-.05em;max-width:1000px;font-weight:600}
+.big-link{font-family:'DM Mono',monospace;color:#e3262e;font-size:clamp(1.1rem,3vw,2rem);border-bottom:1px solid #e3262e;padding-bottom:5px}
+footer{padding:45px 7vw 60px;color:#777}
+.footer-brand{font-weight:700;color:#eee;letter-spacing:-.02em;margin-bottom:20px}
+footer p{font-size:.72rem;line-height:1.8;max-width:800px;margin-bottom:25px}
+footer small{font-family:'DM Mono',monospace;font-size:.65rem}
+@media(max-width:700px){
+  .nav{height:65px;padding:0 6vw}
+  .nav-link{font-size:.6rem}
+  .hero{min-height:calc(100vh - 65px);padding:10vh 6vw}
+  h1{font-size:clamp(3.5rem,18vw,6rem)}
+  .intro{font-size:.92rem}
+  .section{padding:75px 6vw}
+  .section-label{margin-bottom:35px}
+  .cards{grid-template-columns:1fr}
+  .card{min-height:190px}
+  .statement{padding:85px 6vw}
+  footer{padding:38px 6vw 50px}
+}
